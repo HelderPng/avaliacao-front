@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #686565;
+}
+
+.cabecalho {
+    background: linear-gradient(to right, #83a638, #95d904, #0e260a);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.cabecalho h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.cabecalho nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+
+.conteudo {
+    background-color: white;
+   
+    width: 80%;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.conteudo h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.card {
+    
+    background-color: #9b9b72;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 30px;
+    color: #1b3d14;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+   
+}
+
+.card img{
+    width: 20%;
+}
